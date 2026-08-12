@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #F5F4F0;
+    color: #111;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 25px 60px;
+
+    border-bottom: 1px solid #ddd;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #111;
+    font-size: 16px;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+}
+
+nav a.ativo {
+    background-color: #111;
+    color: white;
+    padding: 12px 20px;
+}
+
+main {
+    flex: 1;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 80px 40px;
+}
+
+.hero-texto {
+    width: 520px;
+}
+
+.hero img {
+    width: 520px;
+    height: 520px;
+    object-fit: cover;
+}
+
+.subtitulo {
+    color: #0057ff;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.hero-texto h2 {
+    font-family: Georgia, serif;
+    font-size: 60px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+    max-width: 600px;
+}
+
+.descricao {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #555;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #0057ff;
+    color: white;
+    text-decoration: none;
+    padding: 16px 28px;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #111;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 45px 55px;
+}
+
+.footer-logo {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.footer-nav {
+    display: flex;
+    gap: 30px;
+}
+
+.footer-nav a {
+    color: #888;
+    text-decoration: none;
+    padding: 0;
+    font-size: 14px;
+}
+
+.footer-copy {
+    font-size: 14px;
+    color: #888;
+}
+
+.destaque {
+    display: block;
+    color: #0057ff;
+    font-style: italic;
+    font-weight: normal;
+}
+
+/**Pagina serviços**/
+.servicos {
+    max-width: 1300px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 90px 40px;
+}
+
+.servicos-titulo h2 {
+    font-family: Georgia, serif;
+    font-size: 60px;
+    line-height: 1.1;
+}
+
+.cards-servicos {
+    display: flex;
+    margin-top: 90px;
+    border-top: 3px solid #0057ff;
+}
+
+.card-servico {
+    flex: 1;
+    background-color: white;
+    padding: 45px 40px;
+    min-height: 340px;
+    border-right: 1px solid #ccc;
+}
+
+.card-servico:last-child {
+    border-right: none;
+}
+
+.icone {
+    display: block;
+    color: #0057ff;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.card-servico h3 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.card-servico p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #555;
+}
+
+.ponto {
+    color: #0057ff;
+}
